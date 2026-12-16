@@ -1,0 +1,200 @@
+{
+ "doowop": {
+  "file": "res://audio/radio/doowop.ogg",
+  "length": 556.37,
+  "segments": [
+   {
+    "t": 0.0,
+    "title": "WDOO - DJ"
+   },
+   {
+    "t": 9.8,
+    "title": "\"Fire Escape Serenade\" - The Velvetones"
+   },
+   {
+    "t": 185.95,
+    "title": "WDOO - DJ"
+   },
+   {
+    "t": 194.15,
+    "title": "\"Stoop Light Romance\" - Little Vinnie & The Corsairs"
+   },
+   {
+    "t": 365.54,
+    "title": "WDOO - DJ"
+   },
+   {
+    "t": 373.1,
+    "title": "\"Coney Island Moon\" - The Starlettes"
+   }
+  ]
+ },
+ "crooner": {
+  "file": "res://audio/radio/crooner.ogg",
+  "length": 399.12,
+  "segments": [
+   {
+    "t": 0.0,
+    "title": "WCRN - DJ"
+   },
+   {
+    "t": 12.92,
+    "title": "\"Last Call at the Copper Room\" - Tommy Bellanova & His Orchestra"
+   },
+   {
+    "t": 139.99,
+    "title": "WCRN - DJ"
+   },
+   {
+    "t": 149.61,
+    "title": "\"Moonlight on Mulberry\" - Dean Carroway"
+   },
+   {
+    "t": 267.28,
+    "title": "WCRN - DJ"
+   },
+   {
+    "t": 274.73,
+    "title": "\"You Never Called Me Back\" - Lou Marchetti"
+   }
+  ]
+ },
+ "soul": {
+  "file": "res://audio/radio/soul.ogg",
+  "length": 422.79,
+  "segments": [
+   {
+    "t": 0.0,
+    "title": "WSOL - DJ"
+   },
+   {
+    "t": 10.99,
+    "title": "\"Flatbush Avenue Strut\" - The Gravesend Revue"
+   },
+   {
+    "t": 137.03,
+    "title": "WSOL - DJ"
+   },
+   {
+    "t": 145.73,
+    "title": "\"Don't Make Me Wait\" - Gloria Haynes & The Velvet Band"
+   },
+   {
+    "t": 281.34,
+    "title": "WSOL - DJ"
+   },
+   {
+    "t": 288.75,
+    "title": "\"Saturday at the Savoy\" - The Kingsland Five"
+   }
+  ]
+ },
+ "disco": {
+  "file": "res://audio/radio/disco.ogg",
+  "length": 375.6,
+  "segments": [
+   {
+    "t": 0.0,
+    "title": "WGLT - DJ"
+   },
+   {
+    "t": 15.51,
+    "title": "\"Mirror Ball Mama\" - The Sequin Sisters"
+   },
+   {
+    "t": 128.88,
+    "title": "WGLT - DJ"
+   },
+   {
+    "t": 139.87,
+    "title": "\"Night Shift Lover\" - Donna Day"
+   },
+   {
+    "t": 252.24,
+    "title": "WGLT - DJ"
+   },
+   {
+    "t": 263.91,
+    "title": "\"Platform Shoes\" - The Bensonhurst Disco Orchestra"
+   }
+  ]
+ },
+ "rock": {
+  "file": "res://audio/radio/rock.ogg",
+  "length": 334.54,
+  "segments": [
+   {
+    "t": 0.0,
+    "title": "WRCK - DJ"
+   },
+   {
+    "t": 10.69,
+    "title": "\"Brooklyn Bridge Burning\" - Iron Canarsie"
+   },
+   {
+    "t": 114.06,
+    "title": "WRCK - DJ"
+   },
+   {
+    "t": 121.0,
+    "title": "\"Subway Rat\" - The Gowanus Kings"
+   },
+   {
+    "t": 223.65,
+    "title": "WRCK - DJ"
+   },
+   {
+    "t": 229.6,
+    "title": "\"Midnight on the BQE\" - Steel Pier"
+   }
+  ]
+ },
+ "country": {
+  "file": "res://audio/radio/country.ogg",
+  "length": 597.05,
+  "segments": [
+   {
+    "t": 0.0,
+    "title": "WTWG - DJ"
+   },
+   {
+    "t": 18.12,
+    "title": "\"Jukebox in the Rain\" - Hank Delaney & The Drifting Rangers"
+   },
+   {
+    "t": 160.08,
+    "title": "WTWG - DJ"
+   },
+   {
+    "t": 168.98,
+    "title": "\"Lonesome Interstate\" - Wade Colter"
+   },
+   {
+    "t": 309.79,
+    "title": "WTWG - DJ"
+   },
+   {
+    "t": 318.78,
+    "title": "\"Two Steps From Heartache\" - Luanne Pritchett"
+   },
+   {
+    "t": 448.2,
+    "title": "WTWG - DJ"
+   },
+   {
+    "t": 464.83,
+    "title": "\"Honky-Tonk Saturday Night\" - Hank Delaney & The Drifting Rangers"
+   }
+  ]
+ },
+ "talk": {
+  "file": "res://audio/radio/talk.ogg",
+  "length": 87.79,
+  "segments": [
+   {
+    "t": 0.0,
+    "title": "\"Brooklyn After Dark\" with Sid Pomeranz"
+   }
+  ]
+ }
+}

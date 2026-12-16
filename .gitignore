@@ -1,0 +1,33 @@
+# Godot 4 editor cache and imported-resource cache (regenerated on open)
+.godot/
+.import/
+*.translation
+
+# Builds and exports (ship the exe outside git, e.g. GitHub Releases)
+build/
+export/
+exports/
+*.exe
+*.pck
+*.zip
+*.dmg
+*.apk
+
+# Godot per-user / mono leftovers
+.mono/
+data_*/
+mono_crash.*.json
+export_credentials.cfg
+
+# Python tool caches (tools/*.py asset generators)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
