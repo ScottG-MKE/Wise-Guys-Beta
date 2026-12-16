@@ -1,0 +1,8 @@
+# Normalize text line endings; keep binaries untouched
+* text=auto eol=lf
+*.bat text eol=crlf
+*.ogg binary
+*.glb binary
+*.png binary
+*.jpg binary
+*.webp binary
